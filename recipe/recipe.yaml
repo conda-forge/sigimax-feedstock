@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "1.1.1"
+  version: "1.1.2"
 
 package:
   name: sigimax
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/s/sigimax/sigimax-${{ version }}.tar.gz
-  sha256: d3eb9e27957c94bd1e69c439cb96eb77f919b79275ce795bd0c2f949a1637517
+  sha256: a1e20cf417c7c32b4febcdf5a7538513b5d4dafb23349fa1c92ac323fbad8674
 
 build:
   number: 0
@@ -27,8 +27,8 @@ requirements:
     - plotpy >=2.12.1
     - hdf5plugin >=4.0
     - qtpy >=1.9
-    - psutil >=5.7
-    - sigima >=1.4.1
+    - psutil >=5.9
+    - sigima >=1.4.2
 
 tests:
   # For noarch Python packages, conda-forge checks both the minimum and the
