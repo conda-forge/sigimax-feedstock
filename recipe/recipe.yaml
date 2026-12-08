@@ -27,8 +27,8 @@ requirements:
     - plotpy >=2.12.1
     - hdf5plugin >=4.0
     - qtpy >=1.9
-    - psutil >=5.7
-    - sigima >=1.4.1
+    - psutil >=5.9
+    - sigima >=1.4.2
 
 tests:
   # For noarch Python packages, conda-forge checks both the minimum and the
