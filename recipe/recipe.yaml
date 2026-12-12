@@ -23,8 +23,8 @@ requirements:
     - setuptools
   run:
     - python >=${{ python_min }}
-    - guidata >=3.17.3
-    - plotpy >=2.12.1
+    - guidata >=3.17.4
+    - plotpy >=2.13.0
     - hdf5plugin >=4.0
     - qtpy >=1.9
     - psutil >=5.9
